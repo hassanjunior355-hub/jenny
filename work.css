@@ -1,0 +1,60 @@
+/* BASIC PAGE SETTINGS */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: #24332a; background-color: #f7faf7; }
+/* HEADER */
+.top-header { background-color: white; padding: 18px 7%; display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+.school-brand { display: flex; align-items: center; gap: 14px; }
+.logo { background-color: #19804b; color: white; width: 52px; height: 52px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 28px; font-weight: bold; }
+.top-header h1 { font-size: 21px; color: #17683d; margin: 0; }
+.motto { margin: 6px 0 0; color: #e6a32b; font-style: italic; }
+.contact-top { text-align: right; }
+.contact-top p { margin: 0 0 5px; color: #777; font-size: 13px; }
+/* NAVIGATION */
+.navbar { background-color: #145c38; padding: 20px; display: flex; justify-content: center; flex-wrap: wrap; gap: 25px; }
+.navbar a { color: white; text-decoration: none; font-weight: bold; }
+.navbar a:hover { color: #f2c14e; }
+/* WELCOME HERO */
+.hero { min-height: 390px; background: linear-gradient(110deg, #17683e, #3c9864); color: white; display: flex; align-items: center; padding: 55px 8%; }
+.hero-content { max-width: 680px; }
+.welcome-label, .small-title { color: #f4c451; font-weight: bold; letter-spacing: 2px; font-size: 13px; }
+.hero h2 { font-size: 43px; margin: 12px 0; line-height: 1.15; }
+.hero p { font-size: 17px; line-height: 1.6; }
+.hero-button { display: inline-block; margin-top: 14px; padding: 13px 20px; background-color: #f2bd42; color: #173e29; text-decoration: none; font-weight: bold; border-radius: 5px; }
+.hero-button:hover { background-color: white; }
+/* CONTENT SECTIONS */
+.section { padding: 55px 8%; }
+.section-heading { text-align: center; margin-bottom: 25px; }
+.section-heading .small-title { color: #d49a25; }
+.section-heading h2 { color: #17683e; margin: 10px 0; font-size: 30px; }
+.about-text { max-width: 850px; margin: auto; text-align: center; line-height: 1.8; font-size: 17px; }
+/* ACADEMIC CARDS */
+.academics { background-color: #eaf4ed; }
+.cards { display: flex; justify-content: center; gap: 22px; flex-wrap: wrap; }
+.card { background-color: white; padding: 28px; width: 290px; text-align: center; border-radius: 10px; box-shadow: 0 3px 12px rgba(0,0,0,.08); }
+.card-icon { font-size: 35px; color: #d49a25; }
+.card h3 { color: #17683e; }
+.card p { line-height: 1.6; }
+/* ADMISSIONS BANNER */
+.admissions { background-color: #17683e; color: white; text-align: center; padding: 45px 8%; }
+.admissions h2 { font-size: 30px; }
+.admissions .small-title { color: #f4c451; }
+/* GALLERY STYLE BOXES */
+.gallery-grid { display: flex; gap: 18px; justify-content: center; flex-wrap: wrap; }
+.gallery-box { background-color: #d8eadc; color: #17683e; font-size: 23px; font-weight: bold; min-height: 150px; width: 220px; display: flex; align-items: center; justify-content: center; border-radius: 10px; }
+/* CONTACT */
+.contact { background-color: #eaf4ed; }
+.contact-details { text-align: center; line-height: 1.8; }
+/* FOOTER */
+.footer { background-color: #103e27; color: white; text-align: center; padding: 30px 15px; }
+.footer h3 { margin-bottom: 8px; }
+.footer hr { max-width: 650px; border: 0; border-top: 1px solid #50735d; margin: 20px auto; }
+.copyright { font-size: 13px; color: #c9d7ce; margin-top: 20px; }
+/* MOBILE FRIENDLY */
+@media (max-width: 650px) {
+  .top-header { flex-direction: column; text-align: center; }
+  .contact-top { text-align: center; }
+  .top-header h1 { font-size: 18px; }
+  .navbar { gap: 14px; }
+  .hero h2 { font-size: 31px; }
+  .section-heading h2 { font-size: 25px; }
+}
